@@ -1,0 +1,1 @@
+This is the BoTorch implementation of this work Batch Bayesian Optimization via Bootstrap Sampling.
